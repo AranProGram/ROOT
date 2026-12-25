@@ -1,0 +1,4 @@
+.DS_Store
+.env*
+ROOT-*.json
+node_modules/
