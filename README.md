@@ -1,5 +1,5 @@
 # /ROOT
 
-[![Dos personas y un gato sobre una azotea frente a la ciudad en píxel art](dist/city.png)](https://root-lab-aran-bea.brightridge1025.chatgpt.site)
+[![Dos personas y un gato sobre una azotea frente a la ciudad en píxel art](dist/city.png)](https://aranprogram.github.io/ROOT/)
 
-**[Abrir /ROOT · Vista privada](https://root-lab-aran-bea.brightridge1025.chatgpt.site)** · Apuntes y retos CTF con guardado local.
+**[Abrir /ROOT en GitHub Pages](https://aranprogram.github.io/ROOT/)** · Apuntes y retos CTF con guardado local.
